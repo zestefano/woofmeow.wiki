@@ -6,7 +6,7 @@
 | username       | string        | not null, unique      |
 | firstName      | string        | not null              |
 | lastName       | string        | not null              |
-| email          | string        | not null              |
+| email          | string        | not null, unique      |
 | hashedPassword | string.binary | not null              |
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
