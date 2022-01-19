@@ -20,6 +20,7 @@
 | cat            | boolean       |                       |
 | exotic         | boolean       |                       |
 | about          | text          | not null              |
+| zipcode        | int.          | not null              |
 | userId         | int           | not null, foreign key |
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
