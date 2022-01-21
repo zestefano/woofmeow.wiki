@@ -58,7 +58,7 @@
 | review         | text          | not null              |
 | rating         | int           |                       |
 | userId         | int           | not null, foreign key |
-| sitterId       | int           | not null, foreign key |
+| sitterId       | int           | foreign key           |
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
 
